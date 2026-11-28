@@ -1,0 +1,5 @@
+sing-box
+sing-box-*
+config.json
+*.tar.gz
+node_modules/
